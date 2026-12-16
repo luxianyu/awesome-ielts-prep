@@ -6,6 +6,7 @@ Maintained by the [IELTSActualTests](https://ieltsactualtests.com) team. IELTSAc
 
 ## Contents
 
+- [Study notes](#study-notes)
 - [Featured: IELTSActualTests](#featured-ieltsactualtests)
 - [Exam overview](#exam-overview)
 - [Official resources](#official-resources)
@@ -13,6 +14,13 @@ Maintained by the [IELTSActualTests](https://ieltsactualtests.com) team. IELTSAc
 - [Video](#video)
 - [Contributing](#contributing)
 - [License](#license)
+
+## Study notes
+
+Two free study pages written for this list:
+
+- [IELTS: exam format, scoring and practice checklists](https://luxianyu.github.io/awesome-ielts-prep/exam-format.html) - the four sections, how the overall band is rounded, approximate raw-score conversions, Listening and Reading question types, and checklists for Writing and Speaking.
+- [IELTS four-week study route](https://luxianyu.github.io/awesome-ielts-prep/study-route.html) - a week-by-week route for two to three hours of study a day, with daily tasks and a weekly self-review.
 
 ## Featured: IELTSActualTests
 
@@ -23,10 +31,14 @@ Maintained by the [IELTSActualTests](https://ieltsactualtests.com) team. IELTSAc
 - [Writing questions](https://ieltsactualtests.com/writing) - recently reported Task 1 and Task 2 questions with sample essays.
 - [Speaking question pool](https://ieltsactualtests.com/speaking) - Part 1, 2 and 3 topics.
 - [Band score calculator](https://ieltsactualtests.com/tools/band-score-calculator) - turn raw section scores into bands.
+- [Full mock exam](https://ieltsactualtests.com/mock-exam) - a timed practice simulation that follows the computer-delivered test layout.
+- [Study plans](https://ieltsactualtests.com/study-plans) - routes by time available, target band and weak skill.
+- [Listening question types](https://ieltsactualtests.com/listening/question-types) and [Reading question types](https://ieltsactualtests.com/reading/question-types) - practice questions grouped by type.
+- [Dictation practice](https://ieltsactualtests.com/dictation) - listen and write, to train the ear for Listening.
 
 ## Exam overview
 
-IELTS (International English Language Testing System) is jointly owned by the British Council, IDP: IELTS Australia and Cambridge University Press & Assessment. It tests Listening, Reading, Writing and Speaking and is offered in Academic and General Training versions (the Listening and Speaking tests are the same for both). Formats, delivery options (paper or computer) and fees vary by test centre, so check the official pages below before you book.
+IELTS (International English Language Testing System) is jointly owned by the British Council, IDP: IELTS Australia and Cambridge University Press & Assessment. It tests Listening, Reading, Writing and Speaking and is offered in Academic and General Training versions (the Listening and Speaking tests are the same for both). Formats, delivery options and fees vary by test centre, so check the official pages below before you book.
 
 ## Official resources
 
